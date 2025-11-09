@@ -1,0 +1,142 @@
+{
+  "info": {
+    "name": "EduOS Process Scheduler",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Add Process",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"arrival\": 0,\n  \"burst\": 5,\n  \"priority\": 2\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/process/add",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "add"]
+        }
+      }
+    },
+    {
+      "name": "List Processes",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/process/list",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "list"]
+        }
+      }
+    },
+    {
+      "name": "Clear Processes",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "http://localhost:5000/api/process/clear",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "clear"]
+        }
+      }
+    },
+    {
+      "name": "Run Scheduler - FCFS",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"algorithm\": \"FCFS\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/process/schedule",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "schedule"]
+        }
+      }
+    },
+    {
+      "name": "Run Scheduler - SJF",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"algorithm\": \"SJF\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/process/schedule",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "schedule"]
+        }
+      }
+    },
+    {
+      "name": "Run Scheduler - Priority",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"algorithm\": \"PRIORITY\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/process/schedule",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "schedule"]
+        }
+      }
+    },
+    {
+      "name": "Run Scheduler - Round Robin",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"algorithm\": \"RR\",\n  \"quantum\": 2\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/process/schedule",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "schedule"]
+        }
+      }
+    },
+    {
+      "name": "Run Scheduler - SRTF",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"algorithm\": \"SRTF\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/process/schedule",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "process", "schedule"]
+        }
+      }
+    }
+  ]
+}
