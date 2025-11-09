@@ -19,7 +19,7 @@ An educational operating system project.
 
 - `src/` - Source code
 - `data/` - Data files
-- `ram/` - RAM related files
+- `ram/` - Backend and Fronted related files
 
 ## License
 This project is licensed under the MIT License.
