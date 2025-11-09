@@ -21,5 +21,3 @@ An educational operating system project.
 - `data/` - Data files
 - `ram/` - Backend and Fronted related files
 
-## License
-This project is licensed under the MIT License.
